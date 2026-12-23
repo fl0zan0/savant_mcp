@@ -1,0 +1,15 @@
+# Savant hosts the MCP server can reach. The first one is the default.
+# Copy this file to hosts.toml (next to it, in the current directory, or in
+# ~/.config/savant-mcp/), or point SAVANT_MCP_HOSTS at it.
+# Authentication is by SSH key only: never put a password here.
+
+[hosts.home]
+address = "192.0.2.10"        # IP or name of the Savant host
+user = "RPM"                  # Savant's service account
+key = "~/.ssh/savant_mcp"     # private key whose public half is in the host's ~/.ssh/authorized_keys
+# port = 22
+description = "Main house host"
+
+# [hosts.office]
+# address = "192.0.2.20"
+# key = "~/.ssh/savant_mcp"

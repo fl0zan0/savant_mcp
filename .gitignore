@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# your own hosts (IPs, key paths)
+hosts.toml
